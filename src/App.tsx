@@ -298,7 +298,6 @@ const AppLayout = () => {
         <div className="topbar">
           <div>
             <h1>Sprava prijmu a vydaju</h1>
-            <p>Backend: {apiBase}</p>
           </div>
           <div className="company-select">
             <label>
